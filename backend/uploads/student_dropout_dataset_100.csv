@@ -1,0 +1,101 @@
+Student_ID,Student_Name,Course,Batch,Attendance_Percentage,LeetCode_Progress,Mock_Test_Score,Trainer_Feedback,Course_Progress,Dropout_Risk
+ST001,Vignesh 1,AI & ML,Morning,94,41,97,Good,49,Medium
+ST002,Lakshmi 2,Python Full Stack,Morning,57,29,33,Poor,76,High
+ST003,Surya 3,Python Full Stack,Evening,92,51,91,Good,93,Medium
+ST004,Vignesh 4,Cyber Security,Evening,55,18,87,Good,43,Medium
+ST005,Harish 5,Python Full Stack,Evening,96,17,56,Average,37,Medium
+ST006,Vignesh 6,Cyber Security,Evening,71,78,20,Average,51,Medium
+ST007,Manoj 7,AI & ML,Morning,94,86,66,Good,92,Medium
+ST008,Kavya 8,Java Full Stack,Morning,62,18,90,Good,100,Medium
+ST009,Priya 9,Java Full Stack,Morning,79,22,63,Average,47,Medium
+ST010,Manoj 10,AI & ML,Evening,89,35,52,Good,79,Medium
+ST011,Lakshmi 11,Data Analytics,Morning,84,95,38,Average,38,Medium
+ST012,Ramesh 12,Data Analytics,Morning,95,12,72,Good,70,Medium
+ST013,Divya 13,Cyber Security,Evening,90,81,39,Good,63,Medium
+ST014,Ajith 14,Java Full Stack,Evening,86,12,97,Average,84,Medium
+ST015,Harish 15,Java Full Stack,Evening,51,51,68,Average,45,Medium
+ST016,Divya 16,Python Full Stack,Morning,41,27,83,Average,64,Medium
+ST017,Ajith 17,Cyber Security,Morning,62,11,91,Average,45,Medium
+ST018,Vignesh 18,Python Full Stack,Evening,48,44,56,Good,77,Medium
+ST019,Surya 19,AI & ML,Morning,49,26,88,Average,76,Medium
+ST020,Meena 20,Cyber Security,Evening,60,19,49,Average,36,Medium
+ST021,Ramesh 21,Data Analytics,Evening,44,60,81,Average,32,Medium
+ST022,Arun 22,AI & ML,Evening,88,58,78,Good,82,Medium
+ST023,Sneha 23,Cyber Security,Morning,84,30,89,Good,75,Medium
+ST024,Karthik 24,Cyber Security,Evening,56,36,71,Good,34,Medium
+ST025,Kavya 25,Data Analytics,Morning,49,97,22,Average,96,Medium
+ST026,Anitha 26,Java Full Stack,Evening,83,80,48,Average,48,Medium
+ST027,Rahul 27,Cyber Security,Morning,59,33,31,Average,92,Medium
+ST028,Keerthana 28,Cyber Security,Morning,67,47,53,Average,32,Medium
+ST029,Rahul 29,Python Full Stack,Evening,88,90,23,Good,35,Medium
+ST030,Lakshmi 30,Cyber Security,Evening,86,100,65,Good,38,Medium
+ST031,Vignesh 31,AI & ML,Morning,41,36,75,Average,76,Medium
+ST032,Sneha 32,AI & ML,Morning,83,55,59,Good,92,Medium
+ST033,Rahul 33,Python Full Stack,Morning,70,39,94,Good,100,Medium
+ST034,Karthik 34,AI & ML,Morning,78,46,80,Good,45,Medium
+ST035,Meena 35,AI & ML,Evening,40,40,47,Poor,44,High
+ST036,Kavya 36,AI & ML,Evening,71,64,25,Good,81,Medium
+ST037,Arun 37,AI & ML,Evening,96,67,82,Good,90,Medium
+ST038,Kavya 38,Python Full Stack,Morning,44,17,97,Average,74,Medium
+ST039,Lakshmi 39,Java Full Stack,Evening,71,45,34,Good,70,Medium
+ST040,Meena 40,Python Full Stack,Evening,95,51,51,Good,63,Medium
+ST041,Priya 41,AI & ML,Morning,82,83,21,Good,90,Medium
+ST042,Keerthana 42,Python Full Stack,Morning,53,81,78,Good,90,Medium
+ST043,Surya 43,Data Analytics,Morning,70,85,86,Good,34,Medium
+ST044,Karthik 44,Data Analytics,Morning,80,87,69,Good,42,Medium
+ST045,Meena 45,Cyber Security,Morning,95,11,68,Average,68,Medium
+ST046,Sneha 46,AI & ML,Morning,94,33,90,Good,92,Medium
+ST047,Rahul 47,Data Analytics,Morning,88,75,94,Good,64,Medium
+ST048,Nisha 48,Data Analytics,Evening,41,11,37,Average,68,Medium
+ST049,Priya 49,Cyber Security,Evening,56,70,31,Average,42,Medium
+ST050,Manoj 50,Cyber Security,Evening,92,28,93,Good,94,Medium
+ST051,Kavya 51,Data Analytics,Morning,44,20,52,Average,57,Medium
+ST052,Priya 52,Java Full Stack,Morning,48,72,60,Average,32,Medium
+ST053,Priya 53,Java Full Stack,Morning,86,47,48,Good,76,Medium
+ST054,Pooja 54,AI & ML,Evening,70,14,83,Average,57,Medium
+ST055,Sneha 55,Cyber Security,Morning,58,13,84,Good,88,Medium
+ST056,Priya 56,Java Full Stack,Morning,96,38,61,Good,83,Medium
+ST057,Harish 57,AI & ML,Morning,96,13,92,Average,48,Medium
+ST058,Meena 58,Python Full Stack,Morning,59,17,66,Good,95,Medium
+ST059,Surya 59,Cyber Security,Morning,55,19,89,Good,95,Medium
+ST060,Kavya 60,Data Analytics,Morning,66,28,99,Good,34,Medium
+ST061,Surya 61,Cyber Security,Evening,67,56,73,Good,48,Medium
+ST062,Sneha 62,Python Full Stack,Morning,98,44,38,Average,56,Medium
+ST063,Priya 63,Data Analytics,Evening,44,45,42,Good,78,Medium
+ST064,Surya 64,Cyber Security,Evening,74,35,50,Good,95,Medium
+ST065,Sneha 65,AI & ML,Evening,65,96,52,Average,42,Medium
+ST066,Pooja 66,Data Analytics,Morning,89,80,65,Good,88,Medium
+ST067,Surya 67,Data Analytics,Morning,83,22,47,Average,55,Medium
+ST068,Anitha 68,Cyber Security,Morning,87,92,22,Average,38,Medium
+ST069,Ramesh 69,Cyber Security,Evening,97,92,89,Good,81,Medium
+ST070,Pooja 70,Data Analytics,Morning,40,99,43,Good,98,Medium
+ST071,Priya 71,AI & ML,Morning,70,76,24,Average,70,Medium
+ST072,Divya 72,Python Full Stack,Evening,61,89,68,Good,50,Medium
+ST073,Manoj 73,Data Analytics,Evening,81,61,83,Good,46,Medium
+ST074,Manoj 74,Cyber Security,Evening,97,19,72,Average,50,Medium
+ST075,Manoj 75,Java Full Stack,Morning,41,79,62,Good,93,Medium
+ST076,Ramesh 76,Cyber Security,Morning,46,88,98,Good,44,Medium
+ST077,Kavya 77,Cyber Security,Morning,98,60,49,Good,40,Medium
+ST078,Pooja 78,AI & ML,Morning,91,97,62,Good,60,Medium
+ST079,Divya 79,Python Full Stack,Morning,49,96,93,Good,54,Medium
+ST080,Sneha 80,Python Full Stack,Morning,93,88,39,Good,79,Medium
+ST081,Rahul 81,Java Full Stack,Morning,83,24,95,Good,62,Medium
+ST082,Anitha 82,Data Analytics,Morning,66,17,47,Average,98,Medium
+ST083,Arun 83,AI & ML,Morning,73,43,41,Average,37,Medium
+ST084,Anitha 84,Python Full Stack,Evening,44,18,33,Average,95,Medium
+ST085,Meena 85,AI & ML,Morning,97,58,33,Average,44,Medium
+ST086,Nisha 86,Java Full Stack,Evening,77,69,35,Good,68,Medium
+ST087,Ramesh 87,Data Analytics,Evening,71,30,63,Good,42,Medium
+ST088,Priya 88,Java Full Stack,Evening,71,52,89,Good,83,Medium
+ST089,Meena 89,Data Analytics,Evening,58,48,72,Average,41,Medium
+ST090,Anitha 90,Cyber Security,Morning,47,95,23,Average,80,Medium
+ST091,Nisha 91,Data Analytics,Evening,46,92,95,Good,55,Medium
+ST092,Manoj 92,Cyber Security,Morning,97,37,44,Good,61,Medium
+ST093,Nisha 93,AI & ML,Morning,78,75,66,Good,54,Medium
+ST094,Nisha 94,AI & ML,Evening,55,74,89,Good,46,Medium
+ST095,Arun 95,Data Analytics,Morning,72,94,55,Average,33,Medium
+ST096,Arun 96,Python Full Stack,Morning,76,72,97,Good,38,Medium
+ST097,Ramesh 97,Data Analytics,Evening,57,68,42,Good,58,Medium
+ST098,Arun 98,Data Analytics,Evening,54,51,56,Good,96,Medium
+ST099,Ramesh 99,Cyber Security,Evening,96,82,65,Excellent,85,Low
+ST100,Anitha 100,Data Analytics,Evening,76,87,37,Good,45,Medium
